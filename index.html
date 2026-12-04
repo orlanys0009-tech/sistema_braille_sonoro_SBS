@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema Braille Sonoro (SBS)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Sistema Braille Sonoro (SBS) ⠃</h1>
+    <p>Plataforma interactiva para el aprendizaje del Braille mediante patrones visuales y sonoros</p>
+  </header>
+
+  <div class="main-layout">
+    <!-- SECCIÓN IZQUIERDA: Celdilla Braille y Teclado simulado -->
+    <section class="editor-section">
+      <div class="braille-container">
+        <!-- Columna Izquierda (Puntos 1, 2, 3) -->
+        <div class="braille-column">
+          <div class="key-hint">Q / Y (Punto 1)</div>
+          <button class="dot" data-point="1">1<span class="note">Do</span></button>
+          
+          <div class="key-hint">A / H (Punto 2)</div>
+          <button class="dot" data-point="2">2<span class="note">Re</span></button>
+          
+          <div class="key-hint">Z / N (Punto 3)</div>
+          <button class="dot" data-point="3">3<span class="note">Mi</span></button>
+        </div>
+
+        <!-- Columna Derecha (Puntos 4, 5, 6) -->
+        <div class="braille-column">
+          <div class="key-hint">W / U (Punto 4)</div>
+          <button class="dot" data-point="4">4<span class="note">Fa</span></button>
+          
+          <div class="key-hint">S / J (Punto 5)</div>
+          <button class="dot" data-point="5">5<span class="note">Sol</span></button>
+          
+          <div class="key-hint">X / M (Punto 6)</div>
+          <button class="dot" data-point="6">6<span class="note">La</span></button>
+        </div>
+      </div>
+
+      <!-- Área de Texto Escrito y Controles -->
+      <div class="output-box">
+        <label for="text-output">Escribe...</label>
+        <textarea id="text-output" placeholder="Presiona el acorde y usa la Barra Espaciadora para confirmar las letras o dejar espacios entre palabras..." readonly></textarea>
+        <div class="action-buttons">
+          <button id="play-btn">🔊 Reproducir frase</button>
+          <button id="clear-btn">Limpiar texto</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN DERECHA: Guía Visual del Abecedario y Vocales Acentuadas -->
+    <aside class="reference-section">
+      <h3>Sistema Braille (A-Z)</h3>
+      <div class="alphabet-grid" id="alphabet-grid">
+        <!-- Generado dinámicamente -->
+      </div>
+
+      <h3 class="accent-title">Vocales Acentuadas</h3>
+      <div class="accent-vowels-grid" id="accent-vowels-grid">
+        <!-- Generado dinámicamente -->
+      </div>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
